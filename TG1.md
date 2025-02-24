@@ -36,7 +36,7 @@ Lider de equipe:Criar tarefas, atribuir tarefas, remover tarefas, editar tarefas
 
 Membro de equipe: alterar progresso nas tarefas, acessar tarefas e adicionar comentários nas tarefas.
 
-Sistema administrativo: Registrar tarefas, salvar alterações e realziar displays.
+Sistema administrativo: Registrar tarefas, salvar alterações e realizar displays.
 
 ### Descrever os casos de uso de forma resumida;
 
