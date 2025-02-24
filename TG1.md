@@ -27,6 +27,15 @@ Facilidade de uso, fácil integração, bom desempenho, sistema intuitivo, segur
 ## Modelo de caso de uso:
 
 ### Identificar casos de uso de negócio por ator (cumprir metas do usuário);
+
+Atores: Lider de equipe, membro de equipe.
+
+Casos de uso por ator:
+
+Lider de equipe:Criar tarefas, atribuir tarefas, remover tarefas, editar tarefas e acompanhar o progresso nas tarefas.
+
+Membro de equipe: alterar progresso nas tarefas, acessar tarefas e adicionar comentários nas tarefas.
+
 ### Descrever os casos de uso de forma resumida;
 ### Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;
 ### Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
