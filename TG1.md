@@ -28,13 +28,22 @@ Facilidade de uso, fácil integração, bom desempenho, sistema intuitivo, segur
 
 ### Identificar casos de uso de negócio por ator (cumprir metas do usuário);
 
-Atores: Lider de equipe, membro de equipe.
+**Atores: Lider de equipe, membro de equipe.**
 
-Casos de uso por ator:
+**Casos de uso por ator:**
 
 Lider de equipe:Criar tarefas, atribuir tarefas, remover tarefas, editar tarefas e acompanhar o progresso nas tarefas.
 
 Membro de equipe: alterar progresso nas tarefas, acessar tarefas e adicionar comentários nas tarefas.
+
+**Criar tarefas (Lider de equipe)**
+Lider de equipe seleciona a opção "Criar tarefa". Lider de equipe atribui nome e descrição para a tarefa. Lider de equipe atribui codigo de tarefa. Lider de equipe salva a tarefa. sistema registra e mostra na interface a tarefa criada.
+
+**Alterar progresso nas tarefas (Membro de equipe)**
+Membro de equipe seleciona a tarefa. membro de equipe seleciona a opção "Alterar progresso". Membro de equipe atribui o progreeso desejado. membro de equipe salva a tarefa. sistema mostra na interface a tarefa atualizada.
+
+
+
 
 ### Descrever os casos de uso de forma resumida;
 ### Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;
