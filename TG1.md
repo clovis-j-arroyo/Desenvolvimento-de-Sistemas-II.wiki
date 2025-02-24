@@ -46,6 +46,9 @@ Membro de equipe seleciona a tarefa. membro de equipe seleciona a opção "Alter
 
 
 ### Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;
+
+![image](https://github.com/user-attachments/assets/fbe37945-3af5-495b-ad5b-b3090e3aef56)
+
 ### Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
 
 OBS: Todos os itens devem estar disponibilizados em uma única página da Wiki do projeto.
