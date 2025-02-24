@@ -36,6 +36,8 @@ Lider de equipe:Criar tarefas, atribuir tarefas, remover tarefas, editar tarefas
 
 Membro de equipe: alterar progresso nas tarefas, acessar tarefas e adicionar comentários nas tarefas.
 
+### Descrever os casos de uso de forma resumida;
+
 **Criar tarefas (Lider de equipe)**
 Lider de equipe seleciona a opção "Criar tarefa". Lider de equipe atribui nome e descrição para a tarefa. Lider de equipe atribui codigo de tarefa. Lider de equipe salva a tarefa. sistema registra e mostra na interface a tarefa criada.
 
@@ -43,9 +45,6 @@ Lider de equipe seleciona a opção "Criar tarefa". Lider de equipe atribui nome
 Membro de equipe seleciona a tarefa. membro de equipe seleciona a opção "Alterar progresso". Membro de equipe atribui o progreeso desejado. membro de equipe salva a tarefa. sistema mostra na interface a tarefa atualizada.
 
 
-
-
-### Descrever os casos de uso de forma resumida;
 ### Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;
 ### Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
 
