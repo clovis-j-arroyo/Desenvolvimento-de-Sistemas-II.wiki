@@ -56,4 +56,7 @@ Membro de equipe seleciona a tarefa. membro de equipe seleciona a opção "Alter
 
 ### Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
 
+![image](https://github.com/user-attachments/assets/521409d5-6d68-48c6-918a-c4fc6573cc56)
+
+
 OBS: Todos os itens devem estar disponibilizados em uma única página da Wiki do projeto.
