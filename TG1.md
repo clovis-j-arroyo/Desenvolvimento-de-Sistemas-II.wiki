@@ -2,11 +2,27 @@
 
 ## Cenário de negócio / Concepção:
 
-### O problema ou oportunidade percebida;
-### A razão ou justificativa para esta demanda;
-### A descrição sucinta do produto de software que será produzido;
+A  concepção do negocio baseia-se em um sistema para gerenciamento de tarefas, onde os usuarios poderiam formar times, criar tarefas, atribuir laços entre elas, inserir em que momento e qual o progresso delas, atribuir elas para certas pessoas, entre outros...
+
+### O problema ou oportunidade percebida:
+
+Times podem acabar realizando tarefas de forma desconexa, sem todas as informações necessárias, sem ter acesso à tudo que a tarefa demanda, causando assim um atraso de entregas ou até a possivel perda de prazos.
+
+### A razão ou justificativa para esta demanda:
+
+Esse sistema atenderia a todos aqueles que querem ter com que suas tarefas sejam demonstradas claramente e de forma compreensivel, para que possa ser seguido e até , caso necessário, atribuir a cada pessoa o que foi feito no projeto.
+
+### A descrição sucinta do produto de software que será produzido:
+
+Um sistema  que permite aos usuários criar, atribuir, priorizar e acompanhar tarefas, com recursos como notificações, calendários e integração com outras ferramentas que possam ser usadas durante a realização destas tarefas. (bitbucket, confluence, figma...)
+
 ### Identifique os clientes, usuários e demais envolvidos/impactados com o produto;
+
+Temos um leque grande para clientes, pois o sistema deveria atender desde a pessoa que tem seus projetos pessoais que trabalha sozinha e quer manter eles mais organizados até empresas de diversos portes que dentro de suas equipes querem ter um log de atividades e a manutenção das entregas.
+
 ### Identifique os principais critérios de qualidade para o produto.
+
+Facilidade de uso, fácil integração, bom desempenho, sistema intuitivo, segurança e escalabilidade.
 
 ## Modelo de caso de uso:
 
