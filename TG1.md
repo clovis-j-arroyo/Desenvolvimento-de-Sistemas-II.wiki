@@ -35,6 +35,7 @@ Facilidade de uso, fácil integração, bom desempenho, sistema intuitivo, segur
 Lider de equipe:Criar tarefas, atribuir tarefas, remover tarefas, editar tarefas e acompanhar o progresso nas tarefas.
 
 Membro de equipe: alterar progresso nas tarefas, acessar tarefas e adicionar comentários nas tarefas.
+Sistema administrativo: Registrar tarefas, salvar alterações e realziar displays.
 
 ### Descrever os casos de uso de forma resumida;
 
