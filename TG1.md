@@ -72,7 +72,7 @@ O usuario clica na tarefa que deseja. o sistema faz o display da tarefa escolhid
 
 ### Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
 
-![image](https://github.com/user-attachments/assets/521409d5-6d68-48c6-918a-c4fc6573cc56)
+![image](https://github.com/user-attachments/assets/a50bfc20-64b9-4c49-b929-3b05c9acd4d0)
 
 
 OBS: Todos os itens devem estar disponibilizados em uma única página da Wiki do projeto.
