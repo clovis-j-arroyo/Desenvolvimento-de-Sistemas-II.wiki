@@ -36,12 +36,13 @@ Lider de equipe:Criar tarefas, atribuir tarefas, remover tarefas, editar tarefas
 
 Membro de equipe: alterar progresso nas tarefas, acessar tarefas e adicionar comentários nas tarefas.
 
-Sistema administrativo: Registrar tarefas, salvar alterações e realizar displays.
-
 ### Descrever os casos de uso de forma resumida;
 
 **Criar tarefas (Lider de equipe)**
 Lider de equipe seleciona a opção "Criar tarefa". Lider de equipe atribui nome e descrição para a tarefa. Lider de equipe atribui codigo de tarefa. Lider de equipe salva a tarefa. sistema registra e mostra na interface a tarefa criada.
+
+**Atribuir Tarefas (Lider de equipe)**
+Lider de equipe seleciona uma tarefa. O sistema faz o display da tarefa escolhida.Lider de equipe clica em atribuir tarefa. O sistema faz display de todos os membros da equipe. O lider de equipe seleciona o membro desejado. O sistema atribui a tarefa ao membro escolhido e faz o display da tarefa agora atribuida.
 
 **Alterar progresso nas tarefas (Membro de equipe)**
 Membro de equipe seleciona a tarefa. membro de equipe seleciona a opção "Alterar progresso". Membro de equipe atribui o progreeso desejado. membro de equipe salva a tarefa. sistema mostra na interface a tarefa atualizada.
