@@ -66,7 +66,7 @@ O usuario clica na tarefa que deseja. o sistema faz o display da tarefa escolhid
 ### Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;
 
 ![image](https://github.com/user-attachments/assets/fbe37945-3af5-495b-ad5b-b3090e3aef56)
-![image](https://github.com/user-attachments/assets/9a11339d-37d4-4504-9d52-d56ea826b4a0)
+![image](https://github.com/user-attachments/assets/41d10660-9c29-4ea8-9538-0464ba976284)
 ![image](https://github.com/user-attachments/assets/10ef0aa3-60f3-4dbe-8c98-78ebf361339e)
 
 
