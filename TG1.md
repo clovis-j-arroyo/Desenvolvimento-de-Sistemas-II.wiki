@@ -32,9 +32,9 @@ Facilidade de uso, fácil integração, bom desempenho, sistema intuitivo, segur
 
 **Casos de uso por ator:**
 
-Lider de equipe:Criar tarefas, atribuir tarefas, remover tarefas, editar tarefas e acompanhar o progresso nas tarefas.
+Lider de equipe:Criar tarefas, atribuir tarefas, remover tarefas, acessar tarefas, adicionar comentários nas tarefas, editar tarefas e acompanhar o progresso nas tarefas.
 
-Membro de equipe: alterar progresso nas tarefas, acessar tarefas e adicionar comentários nas tarefas.
+Membro de equipe: alterar progresso nas tarefas, acessar tarefas, acompanhar o progresso nas tarefas e adicionar comentários nas tarefas.
 
 ### Descrever os casos de uso de forma resumida;
 
@@ -44,8 +44,23 @@ Lider de equipe seleciona a opção "Criar tarefa". Lider de equipe atribui nome
 **Atribuir Tarefas (Lider de equipe)**
 Lider de equipe seleciona uma tarefa. O sistema faz o display da tarefa escolhida.Lider de equipe clica em atribuir tarefa. O sistema faz display de todos os membros da equipe. O lider de equipe seleciona o membro desejado. O sistema atribui a tarefa ao membro escolhido e faz o display da tarefa agora atribuida.
 
+**Remover tarefa(Lider de equipe)**
+O lider de equipe seleciona a tarefa que deseja. O sistema faz  o  display da tarefa escolhida. O lider de equipe seleciona a opção de "Remover tarefa". O sistema irá pedir confirmação se realmente deseja excluir a tarefa. O lider de equipe irá confirmar que deseja mesmo excluir. O sistema ira voltar a tela inicial tendo excluido a tarefa.
+
+**Editar tarefas(Lider de equipe)**
+O lider de equipe seleciona a tarefa que deseja. O sistema faz o display da tarefa escolhida. O lider de equipe  seleciona a opção "editar tarefa". O sistema abre o display de edição de tarefas. O lider de equipe faz as alterações desejadas e clica em salvar. O sistema irá salvar e fazer o display da tarefa alterada.
+
 **Alterar progresso nas tarefas (Membro de equipe)**
 Membro de equipe seleciona a tarefa. membro de equipe seleciona a opção "Alterar progresso". Membro de equipe atribui o progreeso desejado. membro de equipe salva a tarefa. sistema mostra na interface a tarefa atualizada.
+
+**Acessar tarefas(usuarios)**
+O usuario  clica na tarefa que deseja ver. O sistema faz o display da tarefa escolhida.
+
+**Acompanhar progresso nas tarefas(usuarios)**
+O usuario clica na tarefa que deseja. o sistema faz o display da tarefa escolhida. O usuario clica em progresso. o sistema faz display da barra de progresso da tarefa.
+
+**Adicionar comentários nas tarefas(usuarios)**
+O usuario clica na tarefa que deseja. o sistema faz o display da tarefa escolhida. O ususario insere no campo de comentarios seu texto e clica enviar. o sistema salva o comentario e recarrega a tarefa com o comentario a mostra.
 
 
 ### Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;
