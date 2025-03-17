@@ -17,7 +17,9 @@
 - Esta é a tela de projetos que tem o quadro kanban, os projetos para escolher o desejado, e dentro do quadro as tasks com suas tasks;
 
 ![image](https://github.com/user-attachments/assets/86cc32ac-79ee-426f-9f0d-eb42b87e1862)
--Esta é a tela de perfil, que mostra seus dados como usuario e algumas informações sobre suas entregas e ativos;
+- Esta é a tela de perfil, que mostra seus dados como usuario e algumas informações sobre suas entregas e ativos;
+
+SEGUE AQUI O LINK DO PROTÓTIPO: https://www.figma.com/design/OHtAD4hiNn2XpZOWhbTNTO/TG2?node-id=0-1&p=f&t=YaHKyEV0z1Mq6QdD-0
 
 
 OBS: Todos os itens devem estar disponibilizados em uma única página da Wiki do projeto.
