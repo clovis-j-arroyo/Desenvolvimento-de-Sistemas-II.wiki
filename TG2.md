@@ -9,8 +9,12 @@
 # Prototipação:
 
 ##  Tendo em vista as interações que os usuários terão com o sistema proposto, elabore a prototipação das telas e navegabilidade; Vocês podem construir wireframes (baixa fidelidade); Façam essa atividade utilizando a ferramenta Figma; Na Wiki do projeto apresentem imagens das telas e descrevam quais seus principais elementos e os seus objetivos. Vocês podem enviar o link interativo do protótipo.
+
+![image](https://github.com/user-attachments/assets/d25e95f4-fa45-4ab7-9303-a06c1818e2f9)
+- Esta é a home que lhe apresenta seus projetos com detalhes, suas tasks mais urgentes e as atividades completas pelo seu time;
+
 ![image](https://github.com/user-attachments/assets/12c434e8-4737-468a-813b-27ba7f591ebe)
-- Esta é a tela de projetos que tem o quadro kanban, os projetos para escolher o desejado, e dentro do quadro as tasks com suas tasks
+- Esta é a tela de projetos que tem o quadro kanban, os projetos para escolher o desejado, e dentro do quadro as tasks com suas tasks;
 
 
 OBS: Todos os itens devem estar disponibilizados em uma única página da Wiki do projeto.
