@@ -14,7 +14,7 @@ O modelo foi projetado com base nos seguintes casos de uso principais:
 - Comunicação da equipe através de comentários
 - Definição clara de responsabilidades através de papéis específicos
 
-Com o seguinte diagrama nota-se as composiçõesem tarefas, projetos, e usuarios, a ausencia de projeto com sprint também existe pois caso você  seja um usuario mais casual também não é necessario o uso de elementos de sprint para ele;
+Com o seguinte diagrama nota-se as composições em tarefas, projetos, e usuarios, a ausencia de projeto com sprint também existe pois caso você  seja um usuario mais casual também não é necessario o uso de elementos de sprint para ele;
 
 
 # Prototipação:
