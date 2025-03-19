@@ -4,6 +4,7 @@
 ## 1. Realize a modelagem de domínio para o projeto; Vocês podem utilizar qualquer uma das 3 formas de realizar a modelagem, inclusive usar mais de uma forma; Descreva como a modelagem foi realizada. Por exemplo, quais partes foram definidas usando padrões de análise e quais modificações foram realizadas; quais partes foram descritas tendo como base os casos de uso, etc.;
 
 ![image](https://github.com/user-attachments/assets/3af4fa41-bc2b-4257-bedf-9d3beb458cd3)
+
 O diagrama representa a estrutura de um sistema de gerenciamento de projetos ágil, usando padrões UML para definir as entidades e seus relacionamentos. A modelagem foi construída com base nos principais elementos utilizados em metodologias ágeis, como projetos, tarefas, sprints e diferentes papéis de usuários.
 O modelo foi projetado com base nos seguintes casos de uso principais:
 
@@ -13,7 +14,7 @@ O modelo foi projetado com base nos seguintes casos de uso principais:
 - Comunicação da equipe através de comentários
 - Definição clara de responsabilidades através de papéis específicos
 
-Esta estrutura permite flexibilidade para implementar funcionalidades comuns em sistemas de gerenciamento de projetos ágeis, como backlogs, burndown charts, e painéis de tarefas (boards).
+Com o seguinte diagrama nota-se as composiçõesem tarefas, projetos, e usuarios, a ausencia de projeto com sprint também existe pois caso você  seja um usuario mais casual também não é necessario o uso de elementos de sprint para ele;
 
 
 # Prototipação:
