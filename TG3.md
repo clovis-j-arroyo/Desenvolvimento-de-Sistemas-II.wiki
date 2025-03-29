@@ -4,7 +4,7 @@
 
 | Versão | Data | Descrição | Autor |
 |--------|------|-----------|-------|
-| 1.0 | 29/03/2025 | Versão inicial da especificação de requisitos | Equipe de Desenvolvimento |
+| 1.0 | 26/03/2025 | Versão inicial da especificação de requisitos | Clovis |
 
 ## 1. Introdução
 
