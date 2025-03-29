@@ -14,10 +14,6 @@ Este documento contém a especificação formal dos requisitos para um aplicativ
 
 O propósito deste aplicativo é fornecer uma ferramenta de gerenciamento de projetos e tarefas que permita aos usuários organizar suas atividades de forma visual, através de quadros, listas e cartões, para gerar maior efetividade e produtividade.
 
-### 1.2 Escopo
-
-O sistema deve permitir a criação e gerenciamento de quadros de projetos, organização de tarefas em listas, atribuição de responsabilidades, definição de prazos, comentários e anexos em tarefas, além de funcionalidades de notificação e integração com outros serviços.
-
 ## 2. Requisitos Funcionais
 
 ### 2.1 Casos de Uso
