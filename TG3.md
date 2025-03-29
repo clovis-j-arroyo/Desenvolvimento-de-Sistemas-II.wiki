@@ -8,11 +8,11 @@
 
 ## 1. Introdução
 
-Este documento contém a especificação formal dos requisitos para um aplicativo de gerenciamento de tarefas similar ao Trello. O documento abrange tanto os requisitos funcionais quanto os não funcionais, bem como as regras de negócio aplicáveis ao sistema.
+Este documento contém a especificação formal dos requisitos para um aplicativo de gerenciamento de tarefas o TaskGoblin O documento contém tanto os requisitos funcionais quanto os não funcionais, como também as regras de negócio aplicáveis ao sistema.
 
 ### 1.1 Propósito
 
-O propósito deste aplicativo é fornecer uma ferramenta de gerenciamento de projetos e tarefas que permita aos usuários organizar suas atividades de forma visual e colaborativa, através de quadros, listas e cartões.
+O propósito deste aplicativo é fornecer uma ferramenta de gerenciamento de projetos e tarefas que permita aos usuários organizar suas atividades de forma visual, através de quadros, listas e cartões, para gerar maior efetividade e produtividade.
 
 ### 1.2 Escopo
 
