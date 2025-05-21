@@ -1,7 +1,7 @@
 # Diagrama
 ##  Diagrama de sequência de projeto do caso de uso principal do sistema, seguindo Padrôes GRASP.
 
-![image](https://github.com/user-attachments/assets/fc447c28-9d89-41ad-b5f2-c551f95f8525)
+![image](https://github.com/user-attachments/assets/5dba0112-89f7-459a-9f1c-cac23e6fd19e)
 
 
 
